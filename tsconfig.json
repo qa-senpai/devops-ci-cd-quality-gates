@@ -1,0 +1,16 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "strict": true,
+    "noEmit": true,
+    "allowJs": true,
+    "paths": {
+      "@pages": ["./app/ui/pages/index.ts"],
+      "@fixtures": ["./tests/fixtures/index.ts"],
+      "@api": ["./app/api/index.ts"]
+    }
+  },
+  "include": ["app/**/*.ts", "tests/**/*.ts", "playwright.config.ts", "src/**/*.js"]
+}
